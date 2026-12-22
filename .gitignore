@@ -1,0 +1,18 @@
+# Build artifacts
+build/
+bin/
+*.o
+*.d
+*.a
+*.out
+*.exe
+
+# Exported telemetry / benchmark outputs
+*.csv
+*.json
+
+# IDE / OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
